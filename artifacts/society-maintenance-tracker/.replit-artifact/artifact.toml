@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Society Maintenance Tracker"
+description = "A role-based apartment society maintenance portal where residents raise and track complaints and administrators manage resolution, notices, priorities, and overdue issues."
+version = "1.0.0"
+id = "artifacts/society-maintenance-tracker"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/", "/api" ]
+localPort = 19247
+
+[services.development]
+run = "BASE_PATH=/ pnpm --filter @workspace/society-maintenance-tracker run build && pnpm --filter @workspace/api-server run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/society-maintenance-tracker", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/society-maintenance-tracker/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19247"
+BASE_PATH = "/"

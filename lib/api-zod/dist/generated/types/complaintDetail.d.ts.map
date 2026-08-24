@@ -1,0 +1,1 @@
+{"version":3,"file":"complaintDetail.d.ts","sourceRoot":"","sources":["../../../src/generated/types/complaintDetail.ts"],"names":[],"mappings":"AAAA;;;;;;GAMG;AACH,OAAO,KAAK,EAAE,SAAS,EAAE,MAAM,aAAa,CAAC;AAC7C,OAAO,KAAK,EAAE,gBAAgB,EAAE,MAAM,oBAAoB,CAAC;AAE3D,MAAM,MAAM,eAAe,GAAG,SAAS,GAAG;IACxC,OAAO,EAAE,gBAAgB,EAAE,CAAC;CAC7B,CAAC"}
