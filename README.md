@@ -1,6 +1,6 @@
 # Society Maintenance Tracker
 
-Nivasa is a role-based apartment society desk. Residents can raise maintenance complaints and follow a permanent status trail; admins can prioritize, resolve, filter, and report on requests, and publish notices.
+HomeHub is a role-based apartment society desk. Residents can raise maintenance complaints and follow a permanent status trail; admins can prioritize, resolve, filter, and report on requests, and publish notices.
 
 ## Features
 
